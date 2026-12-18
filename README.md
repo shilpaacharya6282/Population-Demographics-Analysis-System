@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Population Demographics Analysis System
 
 A professional, real-world **Population Demographics Analysis Dashboard** built with Python and Streamlit. Upload any government-collected demographic CSV or Excel dataset and get instant, fully computed interactive analytics — no hardcoded sample results.
@@ -180,3 +181,7 @@ python utils/sample_data.py 5000     # generate 5 000 rows
 ## License
 
 This project is provided for educational and analytical purposes.
+=======
+# Population-Demographics-Analysis-System
+Demographic Data Analytics is an application that helps users explore and understand population-related information. It allows users to upload CSV datasets and automatically analyse factors such as age, gender, income, education, employment and regional distribution
+>>>>>>> 3849d058b729e0016127cb4d2657ce5831360462
